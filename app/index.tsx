@@ -1,4 +1,5 @@
 
+import FlexboxMenu from "@/components/FlexboxMenu";
 import { Link, router } from "expo-router";
 import { Button, StyleSheet, Text, View } from "react-native";
 import { ScrollView  } from "react-native";
@@ -9,6 +10,9 @@ export default function Index() {
 
     <View style={styles.container} >
       <Text>eiei</Text>
+      <Text>Flexbox Menu</Text>  
+      <FlexboxMenu />
+
       <Link href="/page2" style={styles.link}>
         <Text style={styles.linkText}>ไปหน้าที่ 2</Text>
       </Link>
@@ -49,11 +53,32 @@ export default function Index() {
         <Text style={styles.linkText}>Ex12</Text>
       </Link>
 
+      
+      <Link href="/test-greeting" style={styles.link}>
+        <Text style={styles.linkText}>Test Greeting</Text>
+      </Link>
+      <Link href="/travel" style={styles.link}>
+        <Text style={styles.linkText}>Travel</Text>
+      </Link>
+      <Link href="/resort" style={styles.link}>
+        <Text style={styles.linkText}>Resort</Text>
+      </Link>
+      <Link href="/review" style={styles.link}>
+        <Text style={styles.linkText}>Review</Text>
+      </Link>
+
+      
+       
+      
+
+
+
+
 
     </View>
      </ScrollView>
   );
-}
+}  
 
 const styles = StyleSheet.create({
   container: {    flex: 1,    justifyContent: "center",    alignItems: "center",  },
