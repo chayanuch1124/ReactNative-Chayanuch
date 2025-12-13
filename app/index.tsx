@@ -65,14 +65,22 @@ export default function Index() {
         <Link href="/review" style={styles.link}>
           <Text style={styles.linkText}>Review</Text>
         </Link>
-        
+
         {/* WEEK4 */}
 
         <Link href="/health" style={styles.link}>
           <Text style={styles.linkText}>Health</Text>
         </Link>
 
+        {/* WEEK5 */}
 
+        <Link href="/home" style={styles.link}>
+          <Text style={styles.linkText}>Home</Text>
+        </Link>
+
+        <Link href="/flatlistexample" style={styles.link}>
+          <Text style={styles.linkText}>FlatList Example</Text>
+        </Link>
       </View>
     </ScrollView>
   );
