@@ -22,11 +22,11 @@ export default function Review() {
     <SafeAreaView style={styles.container}>
       <ScrollView contentContainerStyle={styles.scrollContent}>
         {/* ===== Header ===== */}
-        <View style={styles.header}>
+        {/* <View style={styles.header}>
           <Ionicons name="arrow-back" size={24} color="#ff5a3c" />
           <Text style={styles.headerTitle}>Reviews</Text>
           <Text style={styles.replay}>Replay</Text>
-        </View>
+        </View> */}
 
         {/* ===== Rating Summary ===== */}
         <View style={styles.ratingContainer}>
@@ -72,7 +72,7 @@ export default function Review() {
         <View style={styles.card}>
           <View style={styles.profileRow}>
             <Image
-              source={{ uri: "https://i.pravatar.cc/150?u=a042581f4e29026704d" }}
+             source={require("@/assets/week3/profile-3.jpg")}
               style={styles.avatar}
             />
             <View style={styles.profileInfo}>
@@ -98,7 +98,7 @@ export default function Review() {
         <View style={styles.card}>
           <View style={styles.profileRow}>
             <Image
-              source={{ uri: "https://i.pravatar.cc/150?u=a042581f4e29026704e" }}
+              source={require("@/assets/week3/profile-4.jpg")}
               style={styles.avatar}
             />
             <View style={styles.profileInfo}>
