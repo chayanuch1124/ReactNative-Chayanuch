@@ -1,16 +1,16 @@
 import TodoItem from "@/components/week9/TodoItem";
-import { getData } from "@/app/utils/storage";
+import { getData } from "@/utils/storage";
 import { FontAwesome } from "@expo/vector-icons";
 import React, { useEffect, useState } from "react";
-import { FlatList, Text, TouchableOpacity, View } from "react-native";
+import { FlatList, TouchableOpacity, View } from "react-native";
 // import { useNavigation } from '@react-navigation/native';
 
 export default function TodoList() {
   // const navigation = useNavigation();
   const [todos, setTodos] = useState<any>([
-    { id: '1', completed: false, title: "exercise @ 7.00" },
-    { id: '2', completed: false, title: "meeting @ 9.00" },
-    { id: '3', completed: false, title: "go to cinema @ 19.00" },
+    { id: "1", completed: false, title: "exercise @ 7.00" },
+    { id: "2", completed: false, title: "meeting @ 9.00" },
+    { id: "3", completed: false, title: "go to cinema @ 19.00" },
   ]);
 
   console.log("TODOS:", todos);
@@ -20,7 +20,6 @@ export default function TodoList() {
     let data = await getData("todos");
 
     // SET STATE - WRITE CODE HERE
-    
   };
 
   useEffect(() => {
@@ -39,7 +38,6 @@ export default function TodoList() {
     setTodos(t);
 
     // WRITE ITEM TO STORAGE - WRITE CODE HERE
-    
   };
   const onUpdate = (new_title: string, id: string) => {
     //CLONE ARRAY FIRST
@@ -53,7 +51,6 @@ export default function TodoList() {
     setTodos(t);
 
     // WRITE ITEM TO STORAGE - WRITE CODE HERE
-    
   };
   const onCheck = (id: string) => {
     let t = [...todos];
@@ -63,7 +60,6 @@ export default function TodoList() {
     setTodos(t);
 
     // WRITE ITEM TO STORAGE - WRITE CODE HERE
-    
   };
   const onDelete = (id: string) => {
     //CLONE ARRAY FIRST
@@ -74,7 +70,6 @@ export default function TodoList() {
     setTodos(t);
 
     // REMOVE AN ITEM FROM STORAGE - WRITE CODE HERE
-
   };
 
   return (
@@ -111,7 +106,6 @@ export default function TodoList() {
       >
         <FontAwesome name="plus" size={26} />
       </TouchableOpacity>
-         
     </View>
   );
 }

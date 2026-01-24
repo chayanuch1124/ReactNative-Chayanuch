@@ -1,4 +1,4 @@
-import { getData, storeData } from "@/app/utils/storage";
+import { getData, storeData } from "@/utils/storage";
 import React, { useEffect, useState } from "react";
 import { Alert, Button, StyleSheet, Text, TextInput, View } from "react-native";
 
@@ -7,7 +7,7 @@ export default function Height() {
 
   const load = async () => {
     console.log("load");
-    let h = await getData("height") ;
+    let h = await getData("height");
     h = h || "0"; // Default to "0" if no height is stored
     setHeight(h);
   };

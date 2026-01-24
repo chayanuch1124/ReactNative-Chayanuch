@@ -1,4 +1,4 @@
-import { getData, storeData } from "@/app/utils/storage";
+import { getData, storeData } from "@/utils/storage";
 import React, { useEffect, useState } from "react";
 import { Button, StyleSheet, Text, TextInput, View } from "react-native";
 import { LineChart } from "react-native-chart-kit";
@@ -12,7 +12,6 @@ export default function WeightChart() {
     let wc = await getData("weightHistory");
     wc = wc || [10, 20]; // Default to [10, 20] if no weight history is stored
     setWeightHistory(wc);
-    
   };
   useEffect(() => {
     load();
